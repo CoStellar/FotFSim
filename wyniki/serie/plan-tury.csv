@@ -1,0 +1,9 @@
+seria,strategia,partie,wygrane,finały,komplet_zadań,gotowość_po_zadaniach,pięć_odporności,dodatkowe_więzi,zachowane_podróże,niepotwierdzone_trasy,partie_z_dodatkową_więzią,zmienione_wygrane
+losowe_archiwalne,frodo_stealth,200,0,0,6,0,21,0,0,0,0,0
+losowe_archiwalne,turn_plan,200,0,0,6,0,22,5,5,5,3,0
+nazwany_archiwalny,frodo_stealth,160,2,3,74,4,50,0,0,0,0,0
+nazwany_archiwalny,turn_plan,160,2,3,74,4,50,0,0,0,0,0
+losowe_nowe,frodo_stealth,200,0,0,4,0,17,0,0,0,0,0
+losowe_nowe,turn_plan,200,0,0,4,0,17,5,4,5,4,0
+nazwany_nowy,frodo_stealth,160,0,1,85,3,60,0,0,0,0,0
+nazwany_nowy,turn_plan,160,0,1,85,3,60,0,0,0,0,0

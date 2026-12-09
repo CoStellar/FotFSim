@@ -1,0 +1,14 @@
+seria,strategia,partie,wygrane,finały,komplet_zadań,gotowość_po_zadaniach,nadzieja_utracona_mroczne_niebo,nadzieja_utracona_poszukiwania,nadzieja_utracona_brak_cienia,nowe_wygrane,utracone_wygrane
+heroiczny_5_osób,eagles_timing,40,0,0,0,0,84,115,12,0,0
+heroiczny_5_osób,hero_order,40,0,0,0,0,84,115,12,0,0
+heroiczny_5_osób,public_forecast,40,0,0,0,0,81,119,12,0,0
+losowe_archiwalne,hero_order,200,0,0,4,0,440,550,60,0,0
+losowe_archiwalne,public_forecast,200,0,0,4,0,446,548,62,0,0
+losowe_nowe,hero_order,120,0,0,2,0,233,333,42,0,0
+losowe_nowe,public_forecast,120,0,0,2,0,230,332,39,0,0
+nazwany_archiwalny,eagles_timing,160,1,2,86,4,297,477,23,1,0
+nazwany_archiwalny,hero_order,160,0,2,86,4,297,479,23,0,0
+nazwany_archiwalny,public_forecast,160,1,2,88,3,290,474,25,1,0
+nazwany_nowy,eagles_timing,120,0,2,57,1,178,360,28,0,0
+nazwany_nowy,hero_order,120,0,2,57,1,178,360,28,0,0
+nazwany_nowy,public_forecast,120,0,2,55,1,173,348,26,0,0

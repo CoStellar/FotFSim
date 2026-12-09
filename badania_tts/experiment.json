@@ -1,0 +1,15 @@
+{
+  "setups": [
+    {"scenario": "keep_the_darkness_at_bay", "difficulty": "introductory", "players": 2, "train_seed": 51100, "train_count": 70, "check_seed": 51400, "check_count": 55},
+    {"scenario": "riders_of_rohan", "difficulty": "heroic", "players": 3, "train_seed": 51200, "train_count": 45, "check_seed": 51500, "check_count": 35},
+    {"scenario": "sons_of_the_steward", "difficulty": "heroic", "players": 2, "train_seed": 51300, "train_count": 35, "check_seed": 51600, "check_count": 30}
+  ],
+  "profiles": {
+    "krotsze_szlaki": {"route": {"danger": 0.2, "payment": 0.35}},
+    "bezpieczniejsze_szlaki": {"route": {"danger": 0.75, "payment": 0.55, "shortage": 3.5}},
+    "oszczedna_druzyna": {"route": {"danger": 0.5, "payment": 0.75, "shortage": 4}, "actions": [{"action": "prepare", "hero": "frodo_sam", "bias": 8, "before_ring": true}]},
+    "obrona_przy_niskiej_nadziei": {"actions": [{"action": "attack", "bias": 8, "max_hope": 4, "before_ring": true}, {"action": "muster", "bias": 6, "max_hope": 4, "before_ring": true}]},
+    "ostroznosc_przed_finalem": {"search": {}},
+    "plan_dwoch_ruchow": {"route": {"lookahead": 2, "danger": 0.5}, "search": {}}
+  }
+}

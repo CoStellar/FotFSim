@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.upload
+*.pdf
+*.zip
+*.jsonl
+*.save
+.env
+.env.*
+.local/

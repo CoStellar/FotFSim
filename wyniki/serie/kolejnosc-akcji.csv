@@ -1,0 +1,7 @@
+seria,partie,baza_wygrane,wariant_wygrane,baza_finały,wariant_finały,baza_komplety,wariant_komplety,baza_gotowość,wariant_gotowość,partie_z_innym_wyborem,inne_wybory,zyskane_wygrane,utracone_wygrane
+losowe_archiwalne,200,0,0,0,0,6,6,0,0,51,68,0,0
+nazwany_archiwalny,160,2,2,3,3,74,74,4,3,14,16,0,0
+losowe_nowe,200,0,0,0,0,4,4,0,0,35,49,0,0
+nazwany_nowy,160,0,0,1,2,85,86,3,4,8,11,0,0
+losowe_sprawdzenie,100,0,0,0,0,2,2,0,0,21,27,0,0
+nazwany_sprawdzenie,100,1,1,1,1,46,46,3,3,9,10,0,0
